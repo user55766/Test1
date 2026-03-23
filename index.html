@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nativo — Wear Your Roots</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">NATIVO</a>
+      <ul class="nav-links">
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tagline">New Collection 2026</p>
+      <h1>Wear Your Roots</h1>
+      <p class="hero-description">Clothing inspired by culture, crafted for the modern world. Sustainable fashion that tells a story.</p>
+      <a href="#collections" class="btn btn-primary">Explore Collection</a>
+    </div>
+  </header>
+
+  <!-- Featured Collections -->
+  <section id="collections" class="collections">
+    <div class="container">
+      <h2 class="section-title">Featured Collections</h2>
+      <p class="section-subtitle">Each piece carries a story rooted in tradition, designed for today.</p>
+      <div class="collection-grid">
+        <div class="collection-card">
+          <div class="card-image card-image-1"></div>
+          <div class="card-body">
+            <h3>Tierra</h3>
+            <p>Earthy tones and organic textures drawn from the landscape.</p>
+            <a href="#" class="btn btn-outline">Shop Now</a>
+          </div>
+        </div>
+        <div class="collection-card">
+          <div class="card-image card-image-2"></div>
+          <div class="card-body">
+            <h3>Raíces</h3>
+            <p>Bold patterns inspired by ancestral textile traditions.</p>
+            <a href="#" class="btn btn-outline">Shop Now</a>
+          </div>
+        </div>
+        <div class="collection-card">
+          <div class="card-image card-image-3"></div>
+          <div class="card-body">
+            <h3>Alma</h3>
+            <p>Minimalist essentials with hand-crafted details.</p>
+            <a href="#" class="btn btn-outline">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2 class="section-title">Our Story</h2>
+        <p>Nativo was born from a desire to bridge heritage and contemporary style. We partner with local artisans to bring centuries-old craftsmanship into modern silhouettes.</p>
+        <p>Every garment is ethically produced using sustainable materials — because fashion should honor both people and the planet.</p>
+        <a href="#" class="btn btn-primary">Learn More</a>
+      </div>
+      <div class="about-image"></div>
+    </div>
+  </section>
+
+  <!-- Values Banner -->
+  <section class="values">
+    <div class="container values-grid">
+      <div class="value-item">
+        <div class="value-icon">&#9752;</div>
+        <h3>Sustainable</h3>
+        <p>Eco-friendly materials and responsible production.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">&#9998;</div>
+        <h3>Handcrafted</h3>
+        <p>Artisan techniques passed down through generations.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">&#10084;</div>
+        <h3>Ethical</h3>
+        <p>Fair wages and safe conditions for every maker.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / Contact -->
+  <section id="contact" class="newsletter">
+    <div class="container newsletter-content">
+      <h2>Stay Connected</h2>
+      <p>Be the first to know about new drops, exclusive offers, and the stories behind our collections.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('.form-message').textContent = 'Thank you for subscribing!'; this.reset();">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="form-message"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="logo">NATIVO</a>
+        <p>&copy; 2026 Nativo. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Shipping & Returns</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function () {
+      document.querySelector('.nav-links').classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
